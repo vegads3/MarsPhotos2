@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MARTE</string>
+    <string name="loading_failed">Carga fallida</string>
+    <string name="retry">Reintentar</string>
+    <string name="loading">Cargando</string>
+    <string name="mars_photo">MARTE</string>
+</resources>
